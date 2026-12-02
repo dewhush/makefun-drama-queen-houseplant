@@ -1,9 +1,10 @@
-// Tell My Pot I Loved It — entrypoint that writes the one-liner to /output/entry.txt.
-import { mkdirSync, writeFileSync } from "node:fs";
+// Houseplant drama — giving the plant its moment to speak.
+import { mkdirSync as makeDir, writeFileSync as putFile } from "node:fs";
 
-const line =
-  "You feed the Wi-Fi daily but let me die of thirst in the window — tell my pot I loved it.";
+const dropZone: string = "/output";
+makeDir(dropZone, { recursive: true });
 
-mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", line, "utf8");
-console.log(`wrote ${[...line].length} chars`);
+const plantComplaint: string = "You feed the Wi-Fi daily but let me die of thirst in the window \u2014 tell my pot I loved it.";
+putFile(`${dropZone}/entry.txt`, plantComplaint);
+
+// Seriously, water your plants.
