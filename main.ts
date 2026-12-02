@@ -1,4 +1,4 @@
-// Tell My Pot I Loved It: writes the entry to /output/entry.txt.
+// Tell My Pot I Loved It — entrypoint that writes the one-liner to /output/entry.txt.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
